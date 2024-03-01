@@ -1,0 +1,1 @@
+For more details, visit our [GitHub repo](https://github.com/openreplay/openreplay), read our [documentation on installation](https://docs.openreplay.com/en/installation/canvas), or explore our [detailed blog article on canvas support](https://blog.openreplay.com/canvas-support-in-session-replay/).

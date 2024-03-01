@@ -1,1 +1,1 @@
-OpenReplay • [Cloud](https://app.openreplay.com/signup) [Community Support](https://docs.openreplay.com/en/home/) • [Website](https://openreplay.com/)
+OpenReplay  • [Cloud](https://app.openreplay.com/signup)  • [Community Support](https://docs.openreplay.com/en/home/)  • [Website](https://openreplay.com/)

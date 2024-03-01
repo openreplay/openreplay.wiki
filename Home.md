@@ -1,0 +1,10 @@
+### Welcome to the OpenReplay spotlight wiki!
+
+This wiki gives a foretaste of the features we're building and adore at [OpenReplay](https://openreplay.com/).
+
+Each entry highlights a possibility available on our tool. 
+
+1. Capture and replay <canvas> elements in your web app
+1. Tabbing through bugs? One replay to catch them all
+1. Capture and replay React Native sessions
+1. Session replay for iOS developers

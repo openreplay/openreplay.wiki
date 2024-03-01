@@ -1,5 +1,3 @@
-Hey HN,
-
 We've launched the OpenReplay iOS SDK. OpenReplay is a self-hosted session replay tool designed to help developers troubleshoot web applications faster. Now, it can also track user sessions in iOS apps.
 
 **Here's what you get:**

@@ -1,6 +1,6 @@
 ### Welcome to the OpenReplay spotlight wiki!
 
-This wiki gives a foretaste of the features we're building and adore at [OpenReplay](https://openreplay.com/).
+This wiki gives a foretaste of the features we're building and adore at OpenReplay.
 
 Each entry highlights a possibility available on our tool. 
 

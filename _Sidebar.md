@@ -24,6 +24,7 @@
 **More Resources**
 
 * [Session Replay Guide](https://openreplay.com/session-replay-guide.html) ↗
+* [Contributor Guide](https://github.com/openreplay/openreplay/blob/main/CONTRIBUTING.md) ↗
 
 **Community Support**
 

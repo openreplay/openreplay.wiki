@@ -3,6 +3,14 @@
 * [Self-Host](https://github.com/openreplay/openreplay) ↗
 * [Pricing](https://openreplay.com/pricing.html) ↗
 
+**Deployment Guides**
+* [AWS](https://docs.openreplay.com/deployment/deploy-aws) ↗
+* [Google Cloud](https://docs.openreplay.com/deployment/deploy-gcp) ↗
+* [Azure](https://docs.openreplay.com/deployment/deploy-azure) ↗
+* [Kubernetes](https://docs.openreplay.com/deployment/deploy-kubernetes) ↗
+* [Digital Ocean](https://docs.openreplay.com/deployment/deploy-digitalocean) ↗
+* [Scaleway](https://docs.openreplay.com/deployment/deploy-scaleway) ↗
+* [OVHcloud](https://docs.openreplay.com/deployment/deploy-ovhcloud) ↗
 
 **Releases**
 

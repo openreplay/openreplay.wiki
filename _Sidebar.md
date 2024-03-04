@@ -2,6 +2,7 @@
 * [Cloud](https://app.openreplay.com/signup) ↗
 * [Self-Host](https://github.com/openreplay/openreplay) ↗
 * [Pricing](https://openreplay.com/pricing.html) ↗
+* [Tracker](https://docs.openreplay.com/en/using-or/) ↗
 
 **Deployment Guides**
 * [AWS](https://docs.openreplay.com/deployment/deploy-aws) ↗
@@ -20,6 +21,7 @@
 
 * [Getting Started](https://docs.openreplay.com/en/home/) ↗
 * [Blog](https://blog.openreplay.com/) ↗
+* [External Storage](https://docs.openreplay.com/en/configuration/external-storage/) ↗
 
 **More Resources**
 

@@ -4,6 +4,11 @@
 * [Pricing](https://openreplay.com/pricing.html) ↗
 * [Tracker](https://docs.openreplay.com/en/using-or/) ↗
 
+**Compare To**
+* [FullStory](https://www.openreplay.com/compare/openreplay-vs-fullstory.html) ↗
+* [PostHog](https://www.openreplay.com/compare/openreplay-vs-posthog.html) ↗
+* [LogRocket](https://www.openreplay.com/compare/openreplay-vs-logrocket.html) ↗
+
 **Deployment Guides**
 * [AWS](https://docs.openreplay.com/deployment/deploy-aws) ↗
 * [Google Cloud](https://docs.openreplay.com/deployment/deploy-gcp) ↗

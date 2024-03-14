@@ -1,6 +1,6 @@
 We wanted to share how the Cobrowsing feature works within [OpenReplay](https://www.openreplay.com). To start with, Cobrowsing allows its users to monitor their customers' real-time interactions with their websites or products. This can be useful for customer support agents to engage instantly with clients who need assistance. OpenReplay, for its part, is a self-hosted session replay tool that helps developers troubleshoot web apps faster.
 
-*Here’s how we did it:* 
+**_Here’s how we did it:_**
 
 1. When a user starts a session, we open a WebSocket connection to initiate a new "room" on our backend. This room can support one user session and multiple support agents. We use *[socket.io](https://socket.io/)* on the front end and *uWS* on the back end to ensure scalability and performance in case of tens of thousands of rooms with multiple WebSockets connections.
 2. The user's session is then listed in the "Cobrowse" view but remains inactive in terms of data transmission through WebSocket. It awaits a support agent to initiate a live replay connection.

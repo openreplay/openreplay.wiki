@@ -1,4 +1,4 @@
-We wanted to share how the Cobrowsing feature works within [OpenReplay](https://www.openreplay.com). Co-browsing allows its users to monitor their customers' real-time interactions with their websites or products and instantly engage with those who need assistance. OpenReplay, for its part, is a self-hosted session replay tool that helps developers troubleshoot web apps faster.
+We wanted to share how the Co-browsing feature works within [OpenReplay](https://www.openreplay.com). Co-browsing allows its users to monitor their customers' real-time interactions with their websites or products and instantly engage with those who need assistance. OpenReplay, for its part, is a self-hosted session replay tool that helps developers troubleshoot web apps faster.
 
 **_Here’s how we did it:_**
 
